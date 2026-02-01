@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gemini AI Chatbot</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Syntax Highlighting CSS (Atom One Dark Theme) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="chat-container">
+      <header class="chat-header">
+        <h1>Gemini AI</h1>
+        <p>Asisten AI Anda yang ramah</p>
+      </header>
+      <main id="chat-box" class="chat-box"></main>
+      <footer class="chat-footer">
+        <form id="chat-form">
+          <textarea
+            id="user-input"
+            placeholder="Tanyakan sesuatu... (Shift+Enter untuk baris baru)"
+            rows="1"
+            required
+          ></textarea>
+          <button type="submit" title="Kirim">➤</button>
+        </form>
+      </footer>
+    </div>
+
+    <!-- Syntax Highlighting JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>
